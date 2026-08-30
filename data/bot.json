@@ -1,0 +1,41 @@
+{
+  "users": {
+    "8730993703": {
+      "userId": 8730993703,
+      "name": "ᯓ𝐊𝐈𝐍𝐆 𝐎𝐊𝐓𝐎./<404",
+      "username": "@okto_offc707",
+      "lastActive": "2026-08-30T01:04:21.919Z",
+      "joinedAt": "2026-08-30T00:14:58.074Z",
+      "credit": 3,
+      "lastCreditRefill": "2026-08-30T00:14:58.074Z"
+    },
+    "8551947639": {
+      "userId": 8551947639,
+      "name": "⏤͟͟͞͞DЯA❅</> #𝐓𝟐𝟎",
+      "username": "@DraEnv404",
+      "lastActive": "2026-08-30T00:17:02.271Z",
+      "joinedAt": "2026-08-30T00:16:52.509Z",
+      "credit": 3,
+      "lastCreditRefill": "2026-08-30T00:16:52.509Z"
+    },
+    "8964794065": {
+      "userId": 8964794065,
+      "name": "陰毛LES-TGO 🤓 𝐂𝐕𝟏𝟓",
+      "username": "@XenonNonDev",
+      "lastActive": "2026-08-30T00:19:17.707Z",
+      "joinedAt": "2026-08-30T00:18:54.779Z",
+      "credit": 3,
+      "lastCreditRefill": "2026-08-30T00:18:54.779Z"
+    }
+  },
+  "admins": [
+    8964794065
+  ],
+  "resellers": [],
+  "maintenance": false,
+  "credits": {},
+  "stats": {
+    "success": 0,
+    "failed": 0
+  }
+}
